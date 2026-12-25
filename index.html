@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HeyGrace — I'm Grace.</title>
+<title>HeyGrace · I’m Grace.</title>
 <style>
 :root{
   --bg:#ffffff;
@@ -224,6 +224,30 @@ a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
 @media(max-width:760px){.gallery-item .tile-center{transform:none}.gallery-item .tile-art{min-width:55px;max-width:50%}.gallery-item .photo-tile .tile-bottom{display:none}}
 
 .grace-closing{margin:70px 0 35px;background:#ffdc38;padding:clamp(35px,8vw,95px) 25px;text-align:center;color:#252025}.grace-closing svg{width:85px;height:85px;fill:none;stroke:#252025;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transform:rotate(-8deg)}.grace-closing h2{font-size:clamp(34px,6vw,82px);line-height:1.04;letter-spacing:-.05em;margin:20px auto;font-weight:800}.grace-closing em{color:#7039bf;font-style:italic}.grace-closing p{font-size:15px;margin:20px 0 32px}.grace-closing small{font-size:12px;letter-spacing:.03em}
+
+.story-editorial:empty{display:none}
+.story-editorial figure,.story-body figure,.story-article-cover,.story-portrait{margin:0}
+.story-editorial img,.story-photos img,.story-article-cover img,.story-portrait img{width:100%;height:auto;display:block}
+.story-editorial img{border-radius:8px}
+.story-wide img{aspect-ratio:16 / 9;object-fit:cover}
+.story-tall img{aspect-ratio:4 / 5;object-fit:cover}
+.story-custom-title{font-size:clamp(44px,7.5vw,100px);line-height:1.1;margin:20px 0 14px}
+.story-cover{display:block;margin-bottom:15px;overflow:hidden;background:#f3ede2;aspect-ratio:4 / 3;border-radius:6px}
+.story-cover img{width:100%;height:100%;object-fit:cover;display:block}
+.story-article-cover{margin:22px 0}
+.story-article-cover img{max-height:580px;object-fit:contain;object-position:left}
+.story-body{margin-top:25px}
+.story-body figure{margin:22px 0}
+.story-body figcaption{margin-top:9px;color:var(--muted);font-size:13px}
+.story-photos{display:grid;gap:18px;align-items:start}
+.story-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.story-portrait{max-width:320px}
+.story-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.story-tags span{padding:4px 10px;border-radius:5px;background:#eee4fc;font-size:12px}
+.story-compare-control{display:flex;gap:10px;align-items:center;margin-top:10px}
+.story-compare-control input{flex:1}
+#journalPages .journal-spread{grid-template-columns:minmax(0,540px)}
+[data-story-month]{font:inherit;margin-left:8px}
 </style>
 </head>
 <body>
@@ -231,7 +255,7 @@ a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
   <main class="wrap">
     <header class="mast">
       <a class="brand" href="#home" aria-label="返回首页">
-        <span class="en">heygrace.</span>
+        <span class="en">HeyGrace.</span>
         <span class="cn">a life in progress / 正在发生</span>
       </a>
       <nav class="topnav" id="topnav" aria-label="全站导航"></nav>
@@ -268,8 +292,8 @@ a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
           </div>
           <div class="slogan-cn">求知若饥，虚心若愚。</div>
 
-          <div class="intro">认真工作，也认真生活。<br>记录一些思考、喜欢的东西，还有正在发生的小事。</div>
-          <div class="intro-en">Thoughts, things I love, and everyday life in the making.</div>
+          <div class="intro">关于工作，也关于生活。记录那些正在发生、正在思考、正在亲手创造的事。</div>
+          <div class="intro-en">A place for thoughts, work, everyday life, and things I love making.</div>
 
           <div class="side-note"><div class="num">No. 01 / 第一辑</div><div class="txt"><svg viewBox="0 0 74 42" width="64" height="36" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 29 Q20 6 34 15 Q47 23 32 30 Q18 37 22 22 Q32 3 48 10 Q68 16 62 30 M53 25l9 7 8-10"/></svg><span>不急着定义自己。<small>Always a work in progress.</small></span></div></div>
         </div>
@@ -290,7 +314,7 @@ a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
         </aside>
       </section>
 
-      <section class="photo-editorial" id="photoEditorial" aria-label="摄影展示"></section><p class="photo-instructions">鼠标移到图片上发现内容，点击进入阅读；右上角 ＋ 可试放自己的照片。 / Hover to discover, click to read, + to preview a photo.</p><div class="marquee"><span>Thoughts in progress / 正在思考</span><b>✳</b><span>Home in making / 慢慢筑家</span><b>✳</b><span>Small things matter / 小事重要</span><b>✳</b><span>Work & wonder / 工作与好奇</span><b>✳</b><span>Favorite finds / 值得推荐</span></div>
+      <section class="photo-editorial story-editorial" aria-label="首页摄影"></section><div class="marquee"><span>Thoughts in progress / 正在思考</span><b>✳</b><span>Home in making / 慢慢筑家</span><b>✳</b><span>Small things matter / 小事重要</span><b>✳</b><span>Work & wonder / 工作与好奇</span><b>✳</b><span>Favorite finds / 值得推荐</span></div>
 
       <section class="home-block">
         <div class="section-head">
@@ -299,7 +323,7 @@ a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
         </div>
         <div class="filters home-views" aria-label="首页内容浏览方式"><button type="button" data-homeview="gallery" aria-pressed="true">图文 / Gallery</button><button type="button" data-homeview="timeline" aria-pressed="false">时间轴 / Timeline</button></div><div class="cards" id="homeCards"></div><div id="homeTimeline" hidden></div>
       </section>
-    <div id="homeExtras"></div></section>
+    </section>
 
     <section id="categoryPage" class="page hidden" aria-label="栏目页面"></section>
     <article id="articlePage" class="page article-page hidden"></article>
@@ -308,27 +332,8 @@ a:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
   </main>
 </div>
 
+<script id="site-data" type="application/json">{"name":"HeyGrace","heading":"I’m Grace.","posts":[],"about":"\u003cdiv class=\"about-box\"\u003e\u003ch2\u003eI’m Grace.\u003c/h2\u003e\u003cp\u003e关于工作，也关于生活。记录那些正在发生、正在思考、正在亲手创造的事。\u003c/p\u003e\u003cdiv class=\"en-copy\"\u003e\u003cp\u003eA place for thoughts, work, everyday life, and things I love making.\u003c/p\u003e\u003c/div\u003e\u003c/div\u003e","images":{}}</script>
 <script>
-const posts=[
-  {key:'a',cat:'thoughts',tag:'Thoughts / 思考',title:'我们为什么总想把生活过成一份计划？',desc:'在目标、效率和那些不需要有用的时刻之间。',icon:'flower'},
-  {key:'b',cat:'home-life',tag:'Home / 装修',title:'把家一点点变成自己喜欢的样子。',desc:'关于空间、色彩和居住这件小事。',icon:'home'},
-  {key:'c',cat:'journals',tag:'Journals / 手帐',title:'手帐不只是记录，也是一种整理思绪的方式。',desc:'纸张、笔迹，以及给日常留的一点空白。',icon:'book'},
-  {key:'d',cat:'work',tag:'Work / 工作',title:'做市场的人，如何让创意真正落地？',desc:'从商业问题出发，而不是从一张好看的海报出发。',icon:'arrow'},
-  {key:'e',cat:'recs',tag:'Recs / 推荐',title:'那些让日常变得更好的小物。',desc:'家居、文具、数码，以及真正值得分享的好东西。',icon:'heart'},
-  {key:'f',cat:'thoughts',tag:'Thoughts / 生活',title:'工作之外，我还可以是谁？',desc:'不必急着给自己一个固定的答案。',icon:'orbit'},
-  {key:'g',cat:'recs',tag:'Recs / 文具',title:'我的手帐工具清单',desc:'从纸笔到收纳，留给真实使用体验的位置。',icon:'book'},
-  {key:'h',cat:'recs',tag:'Recs / 家居',title:'装修过程中值得记录的好物',desc:'记录挑选理由、使用感受与适用场景。',icon:'home'}
-];
-const translations={
-  a:['Why do we try to turn life into a plan?','Between goals, productivity, and moments that need no purpose.'],
-  b:['Making a home that feels like me','On spaces, colors, and the little things about living.'],
-  c:['Journaling is a way to organize thoughts','Paper, handwriting, and a little space for everyday life.'],
-  d:['How can marketers turn ideas into reality?','Start with the business problem, not a pretty poster.'],
-  e:['Little things that make everyday life better','Home, stationery, tech, and things worth sharing.'],
-  f:['Who am I beyond work?','There is no need to rush toward a fixed answer.'],
-  g:['My journaling toolkit','From paper and pens to storage, with room for real experiences.'],
-  h:['Favorite finds from renovation','Why I chose them, how they feel, and where they fit.']
-};
 const sections=[
   {id:'thoughts',en:'Thoughts',cn:'思考笔记',desc:'关于人生、成长，以及日常里那些值得多想一会儿的事。',descEn:'On life, growth, and questions worth sitting with.',accent:'#ffd94d',icon:'flower',sticker:'Think freely / 自由思考'},
   {id:'work',en:'Work',cn:'工作与商业',desc:'记录品牌、营销、商业观察和工作中的新发现。',descEn:'Notes on marketing, brands, business, and what work teaches me.',accent:'#ef4c9b',icon:'arrow',sticker:'Work in progress / 持续探索'},
@@ -351,94 +356,111 @@ const articlePage=document.getElementById('articlePage');
 const nav=document.getElementById('topnav');
 nav.innerHTML=[{id:'home',en:'Home',cn:'首页'},...sections].map(x=>`<a href="#${x.id}" data-nav="${x.id}"><span class="en">${x.en}</span><span class="cn">${x.cn}</span></a>`).join('');
 function artwork(icon){return `<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[icon]}</svg>`;}
-function cardClass(i){return 'c'+((i%6)+1)}
-// Replace the empty photo areas with your own photography. Session previews are not published or uploaded.
-const previewImages=new Map();
-const mediaArt={eye:'<path d="M12 52Q44 13 94 52Q48 90 12 52Z M37 50Q39 34 52 35Q68 35 69 50Q70 66 54 68Q39 70 37 50Z M46 51q8 -12 14 0q1 10 -8 10q-8 0 -6 -10 M21 18l9 15 M46 9l2 15 M76 14l-7 14 M92 27l-10 9"/>',sun:'<path d="M32 43Q29 23 48 22Q76 18 79 44Q87 72 56 77Q28 78 32 43Z M50 1l2 14 M88 13l-9 10 M104 44l-17 4 M89 84l-10 -10 M50 100l1 -15 M12 80l12 -9 M1 44l18 1 M13 14l13 11 M42 43l1 3 M64 42l1 4 M44 58q10 10 19 -1"/>',...shapes};
-const demoDates={a:'2026-12-07',b:'2026-12-03',c:'2026-11-28',d:'2026-11-21',e:'2026-11-16',f:'2026-10-25',g:'2026-10-18',h:'2026-10-09'};
-posts.push({key:'i',cat:'journals',tag:'Journals / 手帐',title:'给平凡的一天留一页纸。',desc:'一页手帐的构图与记录，等待真实内容。',icon:'book'},{key:'j',cat:'home-life',tag:'Home / 装修',title:'选材时，我想保留什么？',desc:'把装修过程中的选择与细节记录下来。',icon:'home'});Object.assign(demoDates,{i:'2026-10-12',j:'2026-10-04'});Object.assign(translations,{i:['A page for an ordinary day','A little space for daily life.'],j:['What do I want to keep?','Notes on materials and decisions.']});
-function slot(id,title,caption,color,ratio,icon,label='Photo / 摄影',fg='#282127',destination='',revealTitle='',revealEn=''){
- const url=previewImages.get(id)||'';const tag=destination?'a':'div';
- return `<figure class="photo-block"><${tag} ${destination?`href="${destination}" aria-label="阅读 ${revealTitle||title}"`:'role="img" aria-label="'+caption+'"'} class="photo-tile ${url?'filled':''}" data-slot="${id}" style="--tile:${color};--ratio:${ratio};--fg:${fg}">${url?`<img src="${url}" alt="${caption}（本地预览）">`:''}<span class="tile-label"><b>${label}</b></span><span class="tile-center"><svg class="tile-art" viewBox="0 0 110 110" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${mediaArt[icon]||mediaArt.eye}</svg></span><span class="tile-bottom"><span><strong>${title}</strong><small>${caption}</small></span></span>${destination?`<span class="tile-reveal"><span class="reveal-kicker">DISCOVER / 发现</span><strong>${revealTitle||title}</strong><small>${revealEn||caption}</small><span class="read-link">阅读更多 / Read more ↗</span></span>`:''}</${tag}><button class="photo-edit" type="button" data-photo="${id}" aria-label="替换图片：${caption}" title="更换图片 / Replace photo">+</button><figcaption><span>${caption}</span><button type="button" data-photo="${id}">更换图片 / Replace</button></figcaption></figure>`;
-}
-function showHomePhotos(){document.getElementById('photoEditorial').innerHTML=slot('cover','Through my eyes.','首页主摄影 · 横图 16:9','#7950d8','16/9','eye','01 / 封面摄影','#fff','#thoughts','从我的眼睛看世界','Through my eyes.')+slot('home-detail','Little things.','生活随拍 · 竖图 4:5','#f5a1ca','4/5','sun','02 / 日常特写','#282127','#home-life','日常里的小事','Little things.');}
-const mediaColors=['#f5a1ca','#e6dbff','#ffe14a','#f7a8cf','#e7dfff','#ffe14a'];
-function cardsFor(list){return list.map((p,i)=>`<div class="card-entry">${slot('post-'+p.key,'Image / 配图','文章封面 · 4:3',mediaColors[posts.indexOf(p)%6],'4/3',p.icon,p.tag,'#282127','#post/'+p.key,p.title,translations[p.key][0])}<a class="card ${cardClass(i)}" href="#post/${p.key}" aria-label="阅读 ${p.title}"><div class="meta"><span>${p.tag} · ${demoDates[p.key]}（示例）</span></div><h3>${p.title}</h3><div class="en-title">${translations[p.key][0]}</div><p>${p.desc}</p><div class="cta"><span>Read more / 阅读全文</span><span>↗</span></div></a></div>`).join('');}
-function categoryPhotos(section){const labels={'thoughts':['随笔配图','生活观察'],'work':['工作现场','项目细节'],'home-life':['空间全景','装修细节'],'journals':['手帐整页','纸笔特写'],'recs':['好物场景','产品特写'],'about':['个人摄影或肖像','日常片段']};const l=labels[section.id],entries=posts.filter(p=>p.cat===section.id),first=entries[0],last=entries[entries.length-1];return `<section class="category-feature" aria-label="栏目摄影">${slot(section.id+'-wide','Photo story.',l[0]+' · 横图 3:2','#e8dfff','3/2',section.icon,'01 / '+section.cn,'#282127',first?'#post/'+first.key:'',first?.title,first?translations[first.key][0]:'')}${slot(section.id+'-detail','A closer look.',l[1]+' · 竖图 4:5','#ffe14a','4/5','eye','02 / 细节','#282127',last?'#post/'+last.key:'',last?.title,last?translations[last.key][0]:'')}</section>`;}
-let timelineMonth='all',timelineSelected='',journalIndex=0,recFilter='all';
-function timelineMarkup(list,heading='Timeline.',cn='时间轴 / 按日期回看'){const months=[...new Set(list.map(p=>demoDates[p.key].slice(0,7)))].sort().reverse();return `<div class="interactive-head"><h2>${heading}<small>${cn}</small></h2><p>选择月份，再点击时间节点查看笔记。<br>Explore by month and date.<br>日期均为示例 / Sample dates.</p></div><div class="filters timeline-filters" aria-label="按月份筛选">${[['all','全部 / All'],...months.map(m=>[m,m.slice(0,4)+' 年 '+Number(m.slice(5))+' 月 / '+m])].map(([key,label])=>`<button data-month="${key}" aria-pressed="${timelineMonth===key}">${label}</button>`).join('')}</div><div class="timeline"><div class="timeline-list"></div><div class="timeline-preview" aria-live="polite"></div></div>`;}
-function updateTimeline(root,list){const entries=list.filter(p=>timelineMonth==='all'||demoDates[p.key].startsWith(timelineMonth)).sort((a,b)=>demoDates[b.key].localeCompare(demoDates[a.key]));if(!entries.some(p=>p.key===timelineSelected))timelineSelected=entries[0]?.key||'';root.querySelectorAll('[data-month]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.month===timelineMonth)));root.querySelector('.timeline-list').innerHTML=entries.map(p=>`<button type="button" class="time-row" data-time="${p.key}" aria-pressed="${p.key===timelineSelected}"><span class="time-date"><b>${demoDates[p.key].slice(5).replace('-','.')}</b>${demoDates[p.key].slice(0,4)}</span><span class="time-title">${p.title}<small>${translations[p.key][0]}</small></span></button>`).join('');root.querySelector('.timeline-preview').innerHTML=entries.length?cardsFor([entries.find(p=>p.key===timelineSelected)]):'<p class="timeline-empty">暂无内容 / No notes yet.</p>';}
-function journalMarkup(list){journalIndex=Math.max(0,Math.min(journalIndex,list.length-1));const p=list[journalIndex];return `<div class="interactive-head"><h2>Flip through.<small>翻阅手帐</small></h2><p>像翻一本手帐一样浏览。<br>One page at a time.</p></div><div class="journal-spread">${slot('post-'+p.key,'Journal / 手帐','手帐整页 · 4:5','#e7dfff','4/5','book',p.tag,'#282127','#post/'+p.key,p.title,translations[p.key][0])}<div class="journal-copy"><small>PAGE ${String(journalIndex+1).padStart(2,'0')} / 第 ${journalIndex+1} 页 · 示例</small><h3>${p.title}</h3><small>${translations[p.key][0]}</small><p>${p.desc}</p><a href="#post/${p.key}">打开笔记 / Read journal ↗</a></div></div><div class="journal-controls"><button data-journal="-1" ${journalIndex===0?'disabled':''}>← 上一页 / Prev</button><span>${journalIndex+1} / ${list.length}</span><button data-journal="1" ${journalIndex===list.length-1?'disabled':''}>下一页 / Next →</button></div>`;}
-function recMarkup(list){return `<div class="interactive-head"><h2>Good finds.<small>我的好物清单</small></h2><p>按兴趣发现好物。<br>Find something you love.</p></div><div class="filters">${[['all','全部 / All'],['g','文具 / Stationery'],['h','家居 / Home'],['e','生活 / Everyday']].map(([key,label])=>`<button data-rec="${key}" aria-pressed="${recFilter===key}">${label}</button>`).join('')}</div><div class="cards rec-results">${cardsFor(list.filter(p=>recFilter==='all'||p.key===recFilter))}</div>`;}
-function sectionContent(section){const list=posts.filter(p=>p.cat===section.id);if(['thoughts','home-life'].includes(section.id))return `<div id="sectionExperience">${timelineMarkup(list,section.id==='home-life'?'In the making.':'Timeline.',section.id==='home-life'?'装修记录 / 过程时间轴':'思考时间轴 / 按日期回看')}</div>`;if(section.id==='journals')return `<div id="sectionExperience">${journalMarkup(list)}</div>`;if(section.id==='recs')return `<div id="sectionExperience">${recMarkup(list)}</div>`;return `<div class="content-head"><h2>All notes.<small>全部内容</small></h2><span>${list.length} items / ${list.length} 篇</span></div><div class="cards">${cardsFor(list)}</div>`;}
-let chooser=document.createElement('input');chooser.type='file';chooser.accept='image/*';chooser.hidden=true;document.body.appendChild(chooser);let targetId='';
-document.addEventListener('click',e=>{const btn=e.target.closest('[data-photo]');if(!btn)return;targetId=btn.dataset.photo;chooser.click();});
-chooser.addEventListener('change',()=>{const f=chooser.files[0];if(!f||!targetId)return;const id=targetId;const url=URL.createObjectURL(f);const old=previewImages.get(id);if(old)URL.revokeObjectURL(old);previewImages.set(id,url);document.querySelectorAll('[data-slot]').forEach(btn=>{if(btn.dataset.slot!==id)return;let img=btn.querySelector('img');if(!img){img=document.createElement('img');btn.prepend(img);}img.src=url;img.alt='Grace 的本地摄影预览';btn.classList.add('filled');});chooser.value='';});
-showHomePhotos();
-document.getElementById('homeCards').innerHTML=cardsFor(posts.slice(0,6));
-function render(){
-  const route=decodeURIComponent(location.hash.slice(1))||'home';
-  const section=sections.find(s=>s.id===route);
-  const post=route.startsWith('post/')?posts.find(p=>p.key===route.slice(5)):null;
-  const active=post?post.cat:(section?section.id:'home');
-  [homePage,categoryPage,articlePage].forEach(el=>el.classList.add('hidden'));
-  nav.querySelectorAll('a').forEach(a=>a.dataset.nav===active?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  if(post){
-    const sec=sections.find(s=>s.id===post.cat);
-    articlePage.innerHTML=`<a class="crumb" href="#${sec.id}">← ${sec.en} / 返回${sec.cn}</a><div class="tag">${post.tag} / article preview 文章预览</div><h1>${post.title}</h1><p class="article-en">${translations[post.key][0]}</p><div class="article-photo">${slot('post-'+post.key,'Photo story.','文章主图 · 横图 3:2','#e8dfff','3/2',post.icon,post.tag)}</div><p>${post.desc}</p><p>${translations[post.key][1]}</p><div class="notice">这是文章示例位置，正式内容待 Grace 后续补充。<span>This is a sample article area. Final content will be added later by Grace.</span></div>`;
-    articlePage.classList.remove('hidden');
-    document.title=post.title+' | HeyGrace';
-  }else if(section){
-    timelineMonth='all';timelineSelected='';journalIndex=0;recFilter='all';
-    categoryPage.innerHTML=`<div class="route-hero" style="--route-accent:${section.accent};--section-bg:${section.id==='thoughts'||section.id==='journals'?'#ffe14a':section.id==='work'||section.id==='recs'?'#f5a1ca':'#dfd2fb'}"><div><div class="eyebrow">HeyGrace / section</div><h1><span class="scribble">${section.en}.</span></h1><div class="cn">${section.cn}</div><div class="desc">${section.desc}</div><div class="desc-en">${section.descEn}</div></div><div class="route-side"><span class="sticker">${section.sticker}</span>${artwork(section.icon)}</div></div>${categoryPhotos(section)}` +
-      (section.id==='about'
-        ? `<div class="about-box"><h2>Hey, I’m Grace. / 你好，我是 Grace。</h2><p>这里是我的个人网站。关于我的工作、生活、思考和喜欢动手做的事情，都将在这里慢慢记录。</p><p class="en-copy">This is my little corner of the internet, where I collect thoughts, work, everyday life, and things I love making.</p><p><strong>Stay Hungry, Stay Foolish.</strong> / 求知若饥，虚心若愚。</p><p class="en-copy">这里的文字目前仍是原型示例，后续可以完全替换成你的真实自述。</p></div>`
-        : sectionContent(section));
-    categoryPage.classList.remove('hidden');
-    if(['thoughts','home-life'].includes(section.id))updateTimeline(categoryPage.querySelector('#sectionExperience'),posts.filter(p=>p.cat===section.id));
-    document.title=section.en+' | HeyGrace';
-  }else{
-    showHomePhotos();document.getElementById('homeCards').innerHTML=cardsFor(posts.slice(0,6));document.getElementById('homeCards').style.display='';document.getElementById('homeTimeline').hidden=true;document.querySelectorAll('[data-homeview]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.homeview==='gallery')));homePage.classList.remove('hidden');
-    document.title="HeyGrace — I'm Grace.";
+const site = JSON.parse(document.getElementById('site-data').textContent);
+const {posts} = site;
+const empty = '<p class="timeline-empty">这里还没有发布内容。</p>';
+for (const element of nav.querySelectorAll('a')) element.removeAttribute('aria-current');
+
+function showPictures() {
+  for (const image of document.querySelectorAll('.page:not(.hidden) img[data-picture]:not([src])')) {
+    image.src = site.images[image.dataset.picture];
   }
-  renderExtras(post,section);window.scrollTo(0,0);observeReveals();
 }
-if('scrollRestoration' in history)history.scrollRestoration='manual';
-window.addEventListener('hashchange',render);
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]'); if(a && a.hash===location.hash){e.preventDefault(); render();}});
-let revealObserver=null;
-function observeReveals(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;revealObserver?.disconnect();document.documentElement.classList.add('motion-ready');revealObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');revealObserver.unobserve(e.target);}}),{threshold:0.06});document.querySelectorAll('.page:not(.hidden) .card-entry,.page:not(.hidden) .photo-editorial,.page:not(.hidden) .category-feature').forEach(el=>{el.classList.add('reveal-on-scroll');if(el.getBoundingClientRect().top<innerHeight)el.classList.add('shown');else revealObserver.observe(el);});}
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const route=location.hash.slice(1)||'home';const sec=sections.find(s=>s.id===route);if(b.dataset.homeview){const isTime=b.dataset.homeview==='timeline';document.querySelectorAll('[data-homeview]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.getElementById('homeCards').style.display=isTime?'none':'';const root=document.getElementById('homeTimeline');root.hidden=!isTime;if(isTime){timelineMonth='all';timelineSelected='';root.innerHTML=timelineMarkup(posts,'Lately, in time.','最近的记录 / 时间轴');updateTimeline(root,posts);}observeReveals();return;}if(b.dataset.month||b.dataset.time){const root=b.closest('#sectionExperience,#homeTimeline');if(!root)return;if(b.dataset.month)timelineMonth=b.dataset.month;else timelineSelected=b.dataset.time;const list=root.id==='homeTimeline'?posts:posts.filter(p=>p.cat===route);updateTimeline(root,list);return;}if(b.dataset.journal&&sec){journalIndex+=Number(b.dataset.journal);document.getElementById('sectionExperience').innerHTML=journalMarkup(posts.filter(p=>p.cat===route));return;}if(b.dataset.rec&&sec){recFilter=b.dataset.rec;const root=document.getElementById('sectionExperience');root.querySelectorAll('[data-rec]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));root.querySelector('.rec-results').innerHTML=cardsFor(posts.filter(p=>p.cat===route&&(recFilter==='all'||p.key===recFilter)));return;}});
 
-// V10: multimedia modules, using session-only local previews and explicitly configured links.
-const albumSets={},videoSources=new Map(),socialSources=new Map(),externalLinks=new Map();
-const socialDefs=[['red','小红书','REDnote'],['ig','Instagram','摄影与生活 / Photography'],['wechat','微信公众号','WeChat Official Account'],['channels','视频号','WeChat Channels'],['bili','哔哩哔哩','Bilibili'],['email','Email','给我写信 / Write to me']];
-let modal=document.createElement('dialog');modal.className='media-modal';modal.setAttribute('aria-label','媒体预览 / Media preview');document.body.appendChild(modal);let modalRestore=null,lightSet='',lightIndex=0,mode='';
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function mediaHead(en,cn,note=''){return `<div class="media-heading"><h2>${en}<small>${cn}</small></h2><p>${note}</p></div>`;}
-function album(key,cn='生活切片',labels=['光与色 / Light & color','生活里的细节 / Details','沿途 / On the way','一页日常 / Everyday','小小发现 / Little finds']){const colors=['#7950d8','#f5a1ca','#ffe14a','#e6dbff','#f5a1ca'],icons=['eye','sun','flower','book','heart'];const data=labels.map((t,i)=>({id:`album-${key}-${i}`,title:t,color:colors[i%5],icon:icons[i%5]}));albumSets[key]=data;return `<section class="media-section">${mediaHead('Through my eyes.',cn,'点击放大 · 左右切换<br>Click to enlarge · Browse with arrow keys')}<div class="media-grid">${data.map((d,i)=>`<div class="gallery-item ${i===0?'wide':i===1?'narrow':''}">${slot(d.id,d.title,'原创摄影预留 / Photo slot',d.color,i===0?'16/9':i===1?'8/9':'4/3',d.icon,String(i+1).padStart(2,'0')+' / PHOTO',i===0?'#fff':'#282127')}<button class="gallery-open" data-album="${key}" data-index="${i}" aria-label="放大 ${d.title}">↗ 全屏 / View</button></div>`).join('')}</div><p class="media-note">示例画面为手绘占位，点击 ＋ 可试放自己的原创照片。 / Replace the illustrated placeholders with your photos.</p></section>`;}
-function room(after){return `<svg viewBox="0 0 600 375" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="600" height="375" fill="${after?'#f8f3e8':'#d5d4ce'}"/><path d="M0 265H600V375H0Z" fill="${after?'#c9a77f':'#adaaa3'}"/><g stroke="${after?'#af8f69':'#92918c'}" fill="none"><path d="M0 265H600 M70 265L12 375 M180 265L158 375 M300 265V375 M420 265L442 375 M530 265L588 375"/></g><rect x="390" y="42" width="145" height="176" fill="#c9dee0" stroke="white" stroke-width="9"/><path d="M462 42V218M390 127H535" stroke="white" stroke-width="6"/>${after?'<rect x="80" y="43" width="128" height="111" fill="white" stroke="#333" stroke-width="5"/><circle cx="144" cy="97" r="37" fill="#ffcf35"/><path d="M87 142L201 55" stroke="#ad69da" stroke-width="20"/><rect x="45" y="205" width="245" height="95" rx="13" fill="#d5b347"/><rect x="59" y="184" width="216" height="67" rx="14" fill="#eed05d"/><rect x="69" y="198" width="68" height="51" rx="7" fill="#9872cf"/><rect x="194" y="196" width="60" height="54" rx="7" fill="#ed92bf"/><ellipse cx="333" cy="309" rx="97" ry="23" fill="#976e50"/><path d="M280 310v37m106-37v37" stroke="#604735" stroke-width="6"/><ellipse cx="333" cy="302" rx="97" ry="20" fill="#b58c69"/><rect x="323" y="262" width="20" height="39" rx="6" fill="#b26acc"/><path d="M333 261v-27m0 12-18-15m18 10 18-20" stroke="#56794d" stroke-width="3"/><rect x="510" y="286" width="43" height="52" fill="#be765c"/><path d="M532 286V197Q488 166 497 224Q511 249 532 249Q577 186 580 224Q575 250 532 257" fill="#80996b" stroke="#627b52" stroke-width="4"/>':''}</svg>`;}
-function compareMarkup(key){const a='before-'+key,b='after-'+key;return `<section class="media-section">${mediaHead('Before / After.','家的变化','拖动滑块 / Drag to compare')}<div class="media-pair"><div><div class="compare-frame" style="--pos:50%"><div class="compare-layer" data-compare-slot="${a}">${previewImages.has(a)?`<img src="${previewImages.get(a)}" alt="装修前预览">`:room(false)}</div><div class="compare-layer compare-after" data-compare-slot="${b}">${previewImages.has(b)?`<img src="${previewImages.get(b)}" alt="装修后预览">`:room(true)}</div><span class="compare-label a">AFTER / 之后</span><span class="compare-label b">BEFORE / 之前</span><div class="compare-line"></div></div><input class="compare-range" type="range" min="0" max="100" value="50" aria-label="装修前后对比"><button class="mini-action" data-photo="${a}">＋ 装修前 / Before</button><button class="mini-action" data-photo="${b}">＋ 装修后 / After</button></div><div class="compare-copy"><h3>Making it home.<br>慢慢，把家变成喜欢的样子。</h3><p>可以放入同一角度拍摄的两张照片，记录空间真正发生的变化。</p><p class="media-note">当前为室内插画示意，不是 Grace 的真实住宅。 / Illustrative comparison.</p></div></div></section>`;}
-function movieCard(key,title,en,vertical=false){const poster=previewImages.get('poster-'+key),src=videoSources.get(key);return `<div class="movie-card"><div class="movie ${vertical?'vertical':''}" data-slot="poster-${key}">${poster?`<img src="${poster}" alt="视频封面预览">`:''}<svg class="movie-art" viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M16 20Q62 55 95 26T190 37 M8 108Q65 78 100 113T194 112 M36 9l-7 12m-7 64 13 13m124-72 18-12m-1 116 11 8"/><path d="M40 43Q57 30 74 43Q58 54 40 43Z M144 87q13-19 27-1q-3 15-14 17q-12-5-13-16Z"/></svg><span class="movie-label">${vertical?'9:16 / SHORT FILM':'16:9 / FILM'} · ${src?'READY':'PREVIEW'}</span><button class="movie-play" data-play="${key}" data-vertical="${vertical}" aria-label="播放 ${title}">▶</button></div><h3>${title}</h3><p>${en}</p><button class="mini-action" data-video-config="${key}">视频链接 / Link</button><button class="mini-action" data-video-file="${key}">＋ MP4</button><button class="mini-action" data-photo="poster-${key}">封面 / Cover</button><div class="video-status">${src?'已添加视频 / Video added':'待添加真实视频 / Awaiting video'}</div></div>`;}
-function films(key){return `<section class="media-section">${mediaHead('Moving pictures.','动态影像','不自动播放 · 点击观看<br>Click to play · No autoplay')}<div class="video-row">${movieCard(key+'-wide','生活的一小段','A little day in my life.')}${movieCard(key+'-short','片刻','Little moments.',true)}</div><p class="media-note">支持本地视频预览、YouTube/B 站嵌入链接、其他平台原文跳转。 / Local videos, supported embeds and external links.</p></section>`;}
-function socials(){return `<section class="media-section social-band">${mediaHead('Find me elsewhere.','在其他地方找到我','SAY HELLO! / 打个招呼')}<div class="social-grid">${socialDefs.map(([id,n,en])=>{let u=socialSources.get(id);return `<div class="social-link"><div><strong>${n}</strong><small>${en}</small></div>${u?`<a class="social-go" href="${esc(u)}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${n}">↗</a><button class="mini-action" data-social="${id}">编辑</button>`:`<button class="social-go" data-social="${id}" aria-label="添加 ${n} 链接" title="添加链接 / Add link">＋</button>`}</div>`}).join('')}</div><div class="social-note">未添加真实账号前仅为预留入口；点击 ＋ 试填链接。 / Profile links are placeholders until configured.</div></section>`;}
-function closingPage(){return `<section class="grace-closing"><svg viewBox="0 0 100 90" aria-hidden="true"><path d="M50 46Q14 25 25 12Q42 2 50 46Q56 3 76 17Q89 31 50 46Q92 37 87 60Q79 80 50 46Q62 87 39 85Q16 80 50 46Q9 73 8 49Q8 30 50 46Z"/><circle cx="50" cy="46" r="5"/></svg><h2>Stay Hungry,<br><em>Stay Foolish.</em></h2><p>求知若饥，虚心若愚。</p><small>Still becoming. Still curious. / 未完待续，永远好奇。</small></section>`;}
-function renderExtras(post,section){const home=document.getElementById('homeExtras');if(!post&&!section){home.innerHTML=album('home','从我的眼睛看世界')+films('home')+closingPage();return;}if(post){let html='';if(['home-life','journals','work','recs'].includes(post.cat))html+=album('post-'+post.key,'更多图片 / More photographs',['主图之外 / More details','近距离 / A closer look','另一视角 / Another angle']);if(post.cat==='home-life')html+=compareMarkup('post-'+post.key);if(['work','journals','home-life'].includes(post.cat))html+=films('post-'+post.key);if(post.cat==='recs')html+=`<section class="media-section">${mediaHead('Where to find it.','好物链接')}<div data-product-result>${productLink(post.key)}</div></section>`;articlePage.insertAdjacentHTML('beforeend',html);return;}let html='';if(section.id==='home-life')html=compareMarkup('home')+album('renovation','家的摄影档案',['空间全景 / Space','材质细节 / Materials','光影 / Light','施工记录 / Progress','生活角落 / Corners'])+films('renovation');if(section.id==='journals')html=album('journals','手帐作品集',['手帐跨页 / Spread','纸笔细节 / Details','拼贴 / Collage','书写 / Writing','日常 / Daily'])+films('journals');if(section.id==='work')html=films('work')+album('work','项目现场与作品',['项目记录 / Projects','设计细节 / Design','工作现场 / On site']);if(section.id==='recs')html=album('recs','好物实拍',['使用场景 / In use','局部特写 / Details','产品照片 / Product']);if(section.id==='about')html='';categoryPage.insertAdjacentHTML('beforeend',html);}
-function productLink(key){let u=externalLinks.get(key);return (u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">查看商品或原文 / Visit link ↗</a> `:'<p class="media-note">预留购买或品牌官网链接 / Awaiting product link</p>')+`<button class="mini-action" data-product="${key}">编辑链接 / Edit link</button>`;}
-function openModal(title,body){if(!modal.open){modalRestore=document.activeElement;modal.showModal();}modal.innerHTML=`<div class="modal-top"><span>${title}</span><button data-close-modal aria-label="关闭 / Close">×</button></div>${body}`;modal.querySelector('[data-close-modal]').focus();}
-function showLightbox(key,index){mode='gallery';lightSet=key;const list=albumSets[key];lightIndex=(index+list.length)%list.length;const d=list[lightIndex],u=previewImages.get(d.id);openModal('PHOTO GALLERY / 摄影画廊',`<div class="lightbox-stage">${u?`<img src="${u}" alt="${esc(d.title)}">`:`<div class="placeholder" style="background:${d.color}">${artwork(d.icon)}<small>摄影占位 / Photo placeholder</small></div>`}</div><div class="modal-nav"><button data-light="-1">← 上一张</button><span>${lightIndex+1} / ${list.length} · ${d.title}</span><button data-light="1">下一张 →</button></div>`);}
-function urlCheck(v,email=false){if(!v.trim())return '';if(email&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()))return 'mailto:'+v.trim();try{const u=new URL(v.trim());if(['https:','http:'].includes(u.protocol)||(email&&u.protocol==='mailto:'))return u.href;}catch{}throw Error('请输入完整的 http(s) 链接 / Enter a valid URL.');}
-function configure(kind,key){mode='config';const old=kind==='social'?socialSources.get(key):kind==='product'?externalLinks.get(key):videoSources.get(key)?.external;openModal('EDIT / 编辑链接',`<form class="modal-form" data-config="${kind}" data-key="${key}"><label>链接地址 / URL</label><input name="url" type="text" placeholder="https://…" value="${esc(old||'')}"><p>${kind==='video'?'YouTube / B站链接可识别并尝试嵌入，其他网站保留原文跳转。':'请输入真实主页或页面地址，留空可清除。'} 本地演示，刷新后不保留。 / Session preview only.</p><div class="error" role="alert"></div><button class="mini-action" type="submit">保存预览 / Save preview</button></form>`);}
-function videoLink(u){const x=new URL(u),h=x.hostname.toLowerCase();let id='';if(h==='youtu.be')id=x.pathname.slice(1).split('/')[0];else if(['youtube.com','www.youtube.com','m.youtube.com','www.youtube-nocookie.com'].includes(h)){id=x.searchParams.get('v')||x.pathname.match(/\/(?:embed|shorts)\/([^/]+)/)?.[1]||'';}if(/^[\w-]{11}$/.test(id))return {external:u,embed:'https://www.youtube-nocookie.com/embed/'+id};if(['bilibili.com','www.bilibili.com','player.bilibili.com','m.bilibili.com'].includes(h)){let bv=x.pathname.match(/BV[\w]+/)?.[0]||x.searchParams.get('bvid');if(bv&&/^BV[\w]+$/.test(bv))return{external:u,embed:'https://player.bilibili.com/player.html?bvid='+encodeURIComponent(bv)+'&autoplay=0'};}if(/\.(mp4|webm|mov)(?:$|\?)/i.test(u))return{external:u,file:u};return{external:u};}
-function play(key,vertical){const v=videoSources.get(key);if(!v){configure('video',key);return;}mode='video';openModal('MOVING PICTURES / 动态影像',`<div class="video-display ${vertical?'vertical':''}">${v.file?`<video controls playsinline src="${esc(v.file)}"></video>`:v.embed?`<iframe title="外部视频播放器" src="${esc(v.embed)}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:`<a href="${esc(v.external)}" target="_blank" rel="noopener noreferrer">前往原平台观看 / Watch on original platform ↗</a>`}</div>${v.external?`<div class="modal-nav"><a href="${esc(v.external)}" target="_blank" rel="noopener noreferrer">播放器不可用？打开原视频 ↗</a></div>`:''}`);}
-function refreshMedia(){const route=location.hash.slice(1)||'home';const sec=sections.find(x=>x.id===route),post=route.startsWith('post/')?posts.find(x=>x.key===route.slice(5)):null;let pos=scrollY;const target=post?articlePage:sec?categoryPage:document.getElementById('homeExtras');if(post||sec){target.querySelectorAll('.media-section').forEach(el=>el.remove());}renderExtras(post,sec);window.scrollTo(0,pos);}
-let videoChooser=document.createElement('input');videoChooser.type='file';videoChooser.accept='video/*';videoChooser.hidden=true;document.body.appendChild(videoChooser);let videoTarget='';videoChooser.addEventListener('change',()=>{let f=videoChooser.files[0];if(!f)return;let old=videoSources.get(videoTarget);if(old?.file?.startsWith('blob:'))URL.revokeObjectURL(old.file);videoSources.set(videoTarget,{file:URL.createObjectURL(f)});videoChooser.value='';refreshMedia();});
-modal.addEventListener('close',()=>{modal.innerHTML='';mode='';modalRestore?.focus();});modal.addEventListener('click',e=>{if(e.target===modal)modal.close();});document.addEventListener('keydown',e=>{if(modal.open&&mode==='gallery'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();showLightbox(lightSet,lightIndex+(e.key==='ArrowRight'?1:-1));}});
-document.addEventListener('input',e=>{if(e.target.matches('.compare-range'))e.target.closest('.media-pair').querySelector('.compare-frame').style.setProperty('--pos',e.target.value+'%');});chooser.addEventListener('change',()=>{if(!targetId)return;const u=previewImages.get(targetId);if(!u)return;document.querySelectorAll('[data-compare-slot]').forEach(x=>{if(x.dataset.compareSlot===targetId)x.innerHTML=`<img src="${u}" alt="本地装修照片预览">`;});});
-document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-close-modal'))modal.close();else if(b.dataset.album)showLightbox(b.dataset.album,Number(b.dataset.index));else if(b.dataset.light)showLightbox(lightSet,lightIndex+Number(b.dataset.light));else if(b.dataset.play)play(b.dataset.play,b.dataset.vertical==='true');else if(b.dataset.videoConfig)configure('video',b.dataset.videoConfig);else if(b.dataset.videoFile){videoTarget=b.dataset.videoFile;videoChooser.click();}else if(b.dataset.social)configure('social',b.dataset.social);else if(b.dataset.product)configure('product',b.dataset.product);});
-modal.addEventListener('submit',e=>{const f=e.target.closest('[data-config]');if(!f)return;e.preventDefault();try{let kind=f.dataset.config,key=f.dataset.key,u=urlCheck(f.elements.url.value,kind==='social'&&key==='email');const map=kind==='social'?socialSources:kind==='product'?externalLinks:videoSources;if(u)map.set(key,kind==='video'?videoLink(u):u);else map.delete(key);modal.close();refreshMedia();}catch(err){f.querySelector('.error').textContent=err.message;}});
+function byDate(list) {
+  return [...list].filter(post => post.date).sort((a,b) => b.date.localeCompare(a.date));
+}
 
+function timeline(list) {
+  const dated = byDate(list);
+  const months = [...new Set(dated.map(post => post.date.slice(0, 7)))];
+  return dated.length ? `<div class="filters"><label>按月查看
+    <select data-story-month><option value="">全部</option>${months.map(month => '<option>' + month + '</option>').join('')}</select>
+    </label></div><div class="cards" data-story-events>${dated.map(post => post.card).join('')}</div>` : empty;
+}
+
+let journalPage = 0;
+function journal(list) {
+  const post = list[journalPage];
+  return `<div class="journal-spread"><div>${post.card}</div></div><div class="journal-controls">
+    <button data-story-page="-1" ${journalPage === 0 ? 'disabled' : ''}>← 上一篇</button>
+    <span>${journalPage + 1} / ${list.length}</span>
+    <button data-story-page="1" ${journalPage === list.length - 1 ? 'disabled' : ''}>下一篇 →</button></div>`;
+}
+
+function sectionView(section, list) {
+  if (section.id === 'about') return site.about + (list.length ? '<div class="cards">' + list.map(post => post.card).join('') + '</div>' : '');
+  if (!list.length) return empty;
+  if (section.id === 'journals') return '<div id="journalPages">' + journal(list) + '</div>';
+  if (section.id === 'home-life' || section.id === 'thoughts') return timeline(list);
+  return '<div class="cards">' + list.map(post => post.card).join('') + '</div>';
+}
+
+function render() {
+  const route = location.hash.slice(1);
+  const section = sections.find(item => item.id === route);
+  const post = posts.find(item => 'post/' + encodeURIComponent(item.id) === route);
+  for (const page of [homePage, categoryPage, articlePage]) page.classList.add('hidden');
+  const active = post?.category || section?.id || 'home';
+  for (const link of nav.querySelectorAll('a')) {
+    if (link.dataset.nav === active) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+  if (post) {
+    articlePage.innerHTML = post.article;
+    articlePage.classList.remove('hidden');
+    document.title = post.title + ' | ' + site.name;
+  } else if (section) {
+    journalPage = 0;
+    const list = posts.filter(item => item.category === section.id);
+    categoryPage.innerHTML = `<div class="route-hero" style="--route-accent:${section.accent};--section-bg:#dfd2fb">
+      <div><h1><span class="scribble">${section.en}.</span></h1><div class="cn">${section.cn}</div>
+      <div class="desc">${section.desc}</div><div class="desc-en">${section.descEn}</div></div>
+      <div class="route-side">${artwork(section.icon)}</div></div>${sectionView(section, list)}`;
+    categoryPage.classList.remove('hidden');
+    document.title = section.cn + ' | ' + site.name;
+  } else {
+    document.getElementById('homeCards').innerHTML = posts.map(item => item.card).join('') || empty;
+    document.getElementById('homeTimeline').innerHTML = timeline(posts);
+    homePage.classList.remove('hidden');
+    document.title = site.name + ' · ' + site.heading;
+  }
+  showPictures();
+  window.scrollTo(0, 0);
+}
+
+window.addEventListener('hashchange', render);
+document.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.dataset.homeview) {
+    const isTimeline = button.dataset.homeview === 'timeline';
+    document.getElementById('homeCards').classList.toggle('hidden', isTimeline);
+    document.getElementById('homeTimeline').hidden = !isTimeline;
+    for (const item of document.querySelectorAll('[data-homeview]')) item.setAttribute('aria-pressed', String(item === button));
+  } else if (button.dataset.storyPage) {
+    const list = posts.filter(post => post.category === 'journals');
+    const next = journalPage + Number(button.dataset.storyPage);
+    if (next < 0 || next >= list.length) return;
+    journalPage = next;
+    document.getElementById('journalPages').innerHTML = journal(list);
+  }
+  showPictures();
+});
+document.addEventListener('change', event => {
+  const filter = event.target;
+  if (!filter.hasAttribute('data-story-month')) return;
+  const root = filter.closest('#homeTimeline, #categoryPage');
+  const list = byDate(root.id === 'homeTimeline' ? posts : posts.filter(post => '#' + post.category === location.hash));
+  root.querySelector('[data-story-events]').innerHTML = list.filter(post => post.date.startsWith(filter.value)).map(post => post.card).join('');
+  showPictures();
+});
+document.addEventListener('input', event => {
+  const slider = event.target;
+  if (slider.hasAttribute('data-story-compare')) {
+    slider.closest('figure').querySelector('.compare-frame').style.setProperty('--pos', slider.value + '%');
+  }
+});
 render();
-</script>
-</body>
-</html>
+
+</script></body></html>
